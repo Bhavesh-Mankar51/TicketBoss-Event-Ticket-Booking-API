@@ -28,11 +28,16 @@
 - Node.js 18+
 - MongoDB (local or Atlas)
 
+
 ### Installation
 
-git clone <>
+```
+git clone https://github.com/Bhavesh-Mankar51/TicketBoss-Event-Ticket-Booking-API.git
+
 cd TicketBoss
+
 npm install
+```
 
 
 ### Environment Variables
